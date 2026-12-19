@@ -1,2 +1,2 @@
 # Ola_Mundo
-Aprendendo sobre repositórios e versinamento
+Aprendendo sobre repositórios e versionamento.
